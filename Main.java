@@ -1,11 +1,10 @@
 public class Main {
-    public static void main(String[] args) throws Exception {
+    public static void main(String[] args) {
+        Piramida p1 = new Piramida(4);
+        Piramida p2 = new Piramida(3);
 
-        Patrat patrat1 = new Patrat();
-        System.out.println(patrat1);
-        Patrat patrat2 = new Patrat();
-        System.out.println(patrat2);
-        Patrat patrat3 = new Patrat();
-        System.out.println(patrat3);
+        p1.tipareste();
+        System.out.println();
+        p2.tipareste();
     }
 }
